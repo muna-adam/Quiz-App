@@ -1,13 +1,12 @@
-
 score = 0
-print("kusoo dhawoow su'aalahaan")
 
+print("Welcome to the quiz!")
 
 while True:
-    print("1) start the quiz")
-    print("2) exit the quiz")
+    print("1) Start the quiz")
+    print("2) Exit the quiz")
 
-    choice = input("dooro: ")
+    choice = input("Choose: ")
 
     if choice == "1":
 
@@ -16,61 +15,58 @@ while True:
         print("b) while")
         print("c) loop")
 
-        dooro_jawaabta = input("jawaab: ")
+        answer = input("Answer: ")
 
-        if dooro_jawaabta == "b":
+        if answer == "b":
             print("Correct")
             score += 1
         else:
             print("Wrong")
-        
 
         print("Which function is used to get input from the user?")
         print("a) print()")
         print("b) input()")
         print("c) get()")
 
-        dooro_jawaabta = input("jawaab: ")
+        answer = input("Answer: ")
 
-        if dooro_jawaabta == "b":
+        if answer == "b":
             print("Correct")
             score += 1
         else:
             print("Wrong")
-            
 
         print("Which symbol is used for comments in Python?")
         print("a) //")
         print("b) #")
         print("c) <--")
 
-        dooro_jawaabta = input("jawaab: ")
+        answer = input("Answer: ")
 
-        if dooro_jawaabta == "#":
+        if answer == "b":
             print("Correct")
             score += 1
         else:
             print("Wrong")
-           
 
         print("What keyword is used for conditions in Python?")
         print("a) if")
         print("b) check")
         print("c) when")
 
-        dooro_jawaabta = input("jawaab: ")
+        answer = input("Answer: ")
 
-        if dooro_jawaabta == "a":
+        if answer == "a":
             print("Correct")
             score += 1
         else:
             print("Wrong")
-            
+
         print("Final Score:", score)
 
     elif choice == "2":
-        print("goodbye")
+        print("Goodbye!")
         break
 
     else:
-        print("invalid choice")
+        print("Invalid choice")
