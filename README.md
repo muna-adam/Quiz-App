@@ -102,6 +102,6 @@ This project helped me practice:
 
 ## 👨‍💻 Author
 
-**Muna Adam**
+**Maymuun Aadam**
 
 Python Beginner Project
